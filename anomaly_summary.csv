@@ -1,0 +1,4 @@
+method,n_flags,true_flags,false_flags,windows,windows_hit,days,precision,window_recall,false_flags_per_day
+rolling_z,531,159,372,12,11,112.0,0.2994,0.9167,3.3214
+rolling_z_persist,279,107,172,12,5,112.0,0.3835,0.4167,1.5357
+isolation_forest,328,99,229,12,11,112.0,0.3018,0.9167,2.0446

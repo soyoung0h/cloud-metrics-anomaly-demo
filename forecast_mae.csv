@@ -1,0 +1,9 @@
+series,naive,seasonal_naive,holt_winters,test_mean,hw_vs_snaive_pct,hw_vs_naive_pct
+ec2_cpu_utilization_24ae8d,0.018,0.017,0.0105,0.1295,38.6401,41.7947
+ec2_cpu_utilization_53ea38,0.0248,0.0257,0.0195,1.8229,24.1945,21.609
+ec2_cpu_utilization_5f5533,0.2249,0.1498,0.2051,38.3211,-36.9678,8.78
+ec2_cpu_utilization_77c1ca,13.7868,15.6576,15.4626,15.2278,1.245,-12.155
+ec2_cpu_utilization_825cc2,2.7296,2.5695,4.6548,93.2762,-81.1574,-70.5334
+ec2_cpu_utilization_ac20cd,0.1009,26.62,1.405,99.0237,94.7218,-1292.6679
+ec2_cpu_utilization_c6585a,0.008,0.0038,0.0043,0.0857,-14.2814,45.8875
+ec2_cpu_utilization_fe7f93,3.7542,3.9319,4.2584,6.7967,-8.305,-13.4313
