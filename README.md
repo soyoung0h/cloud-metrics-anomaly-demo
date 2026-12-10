@@ -45,6 +45,14 @@ Example server `fe7f93`: grey bands are labelled anomaly windows; ticks show eac
 - One 24-hour holdout per server; no rolling backtest.
 
 ## Run
+
+With Docker (same library versions as the results above):
+```bash
+docker build -t cloud-metrics-demo .
+docker run --rm cloud-metrics-demo
+```
+
+Without Docker:
 ```bash
 git clone --depth 1 https://github.com/numenta/NAB.git
 pip install -r requirements.txt
